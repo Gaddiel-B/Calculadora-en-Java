@@ -9,7 +9,11 @@ public Operaciones(double n1, double n2){
 }
 
 public static double suma(double n1, double n2){
-    return n1 * n2;
+    return n1 + n2;
+}
+
+public static double resta(double n1, double n2){
+    return n1 - n2;
 }
 
 @Override
