@@ -1,0 +1,24 @@
+public class Operaciones{
+
+private double n1;
+private double n2;
+
+public Operaciones(double n1, double n2){
+    this.n1 = n1;
+    this.n2 = n2;
+}
+
+public static double suma(double n1, double n2){
+    return n1 * n2;
+}
+
+@Override
+public String toString() {
+    return "";
+}
+
+
+
+
+ 
+}
