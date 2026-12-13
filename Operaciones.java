@@ -24,6 +24,14 @@ public static double divide(double n1, double n2){
     return n1 / n2;
 }
 
+public static double potencia(double n1, double n2){
+    return Math.pow(n1, n2);
+}
+
+public static double raiz(double n1){
+    return Math.sqrt(n1);
+}
+
 @Override
 public String toString() {
     return "";

@@ -16,7 +16,8 @@ public class Calculadora {
         n2 = sc.nextDouble();
         sc.nextLine();
 
-        double res = Operaciones.suma(n1, n2);
+        double res;
+        res = Operaciones.suma(n1, n2);
         
         System.out.println(res);
     }
