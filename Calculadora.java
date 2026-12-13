@@ -4,21 +4,24 @@ public class Calculadora {
     public static void main(String[] args) {
         double n1;
         double n2;
+        int op = -1;
+        double res;
         System.out.println("Calculadora en Java - inicio");
 
         Scanner sc = new Scanner(System.in);
 
-        System.out.print("Introduce el primer número: ");
-        n1 = sc.nextDouble();
-        sc.nextLine();
+    while (op != 7) {
+        System.out.print("Introduce una opción: ");
+        op = sc.nextInt();
 
-        System.out.print("Introduce el segundo número: ");
-        n2 = sc.nextDouble();
-        sc.nextLine();
 
-        double res;
-        res = Operaciones.suma(n1, n2);
-        
-        System.out.println(res);
+        }
+
+        sc.close();
+        System.out.println("Programa finalizado.");
+
+    }
     }
 }
+
+        

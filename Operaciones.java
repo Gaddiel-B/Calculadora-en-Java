@@ -21,7 +21,12 @@ public static double multiplica(double n1, double n2){
 }
 
 public static double divide(double n1, double n2){
-    return n1 / n2;
+    if (n2 == 0) {
+        System.out.println("No se puede dividir entre 0");
+        return 0;
+    }else{
+        return n1/n2;
+    }
 }
 
 public static double potencia(double n1, double n2){
