@@ -11,11 +11,13 @@ public class Calculadora {
         Scanner sc = new Scanner(System.in);
 
     while (op != 7) {
-        System.out.print("Introduce una opción: ");
+        System.out.println("Introduce una opción: " + "\n1.SUMAR" + "\n2.RESTAR" + "\n3.MULTIPLICAR" + "\n4.DIVIDIR" + "\n5.POTENCIAR" + "\n6.RAIZ" + "\n7.Salir\n");
+        System.out.print("Opcion:");
         op = sc.nextInt();
 
         switch (op) {
             case 1:
+                System.out.println("SUMAR");
                 System.out.print("Introduce el primer número: ");
                 n1 = sc.nextDouble();
                 sc.nextLine();
@@ -30,49 +32,69 @@ public class Calculadora {
                 break;
 
             case 2:
+                System.out.println("RESTAR");
                 System.out.print("Introduce el primer número: ");
                 n1 = sc.nextDouble();
                 sc.nextLine();
 
                 System.out.print("Introduce el segundo número: ");
                 n2 = sc.nextDouble();
-                sc.nextLine();                
+                sc.nextLine();   
+                
+                res=Operaciones.resta(n1, n2);
+                System.out.println(res);
                 break;
 
             case 3:
+                System.out.println("MULTIPLICAR");
                 System.out.print("Introduce el primer número: ");
                 n1 = sc.nextDouble();
                 sc.nextLine();
 
                 System.out.print("Introduce el segundo número: ");
                 n2 = sc.nextDouble();
-                sc.nextLine();                
+                sc.nextLine();     
+                
+                res = Operaciones.multiplica(n1, n2);
+                System.out.println(res);
                 break;
 
             case 4:
+                System.out.println("DIVIDIR");
                 System.out.print("Introduce el primer número: ");
                 n1 = sc.nextDouble();
                 sc.nextLine();
 
                 System.out.print("Introduce el segundo número: ");
                 n2 = sc.nextDouble();
-                sc.nextLine();                
+                sc.nextLine();     
+                
+                res = Operaciones.divide(n1, n2);
+                System.out.println(res);
                 break;
 
             case 5:
+                System.out.println("POTENCIAR");
                 System.out.print("Introduce el primer número: ");
                 n1 = sc.nextDouble();
                 sc.nextLine();
 
                 System.out.print("Introduce el segundo número: ");
                 n2 = sc.nextDouble();
-                sc.nextLine();                
+                sc.nextLine();    
+                
+                res = Operaciones.potencia(n1, n2);
+                System.out.println(res);
                 break;
 
             case 6:
-                System.out.print("Introduce el primer número: ");
+                System.out.println("RAIZ");
+                System.out.print("Introduce el número: ");
                 n1 = sc.nextDouble();
-                sc.nextLine();            
+                sc.nextLine();    
+                
+                res = Operaciones.raiz(n1);
+                System.out.println(res);
                 break;
 
             case 7:
@@ -84,10 +106,9 @@ public class Calculadora {
                 break;
         }
 
+    }
         sc.close();
         System.out.println("Programa finalizado.");
-
-    }
     }
 }
 
