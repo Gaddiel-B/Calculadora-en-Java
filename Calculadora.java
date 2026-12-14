@@ -1,3 +1,4 @@
+import java.util.InputMismatchException;
 import java.util.Scanner;
 
 public class Calculadora {
@@ -10,7 +11,9 @@ public class Calculadora {
 
         Scanner sc = new Scanner(System.in);
 
+
     while (op != 7) {
+            try {
         System.out.println("Introduce una opción: " + "\n1.SUMAR" + "\n2.RESTAR" + "\n3.MULTIPLICAR" + "\n4.DIVIDIR" + "\n5.POTENCIAR" + "\n6.RAIZ" + "\n7.Salir\n");
         System.out.print("Opcion:");
         op = sc.nextInt();
@@ -102,11 +105,15 @@ public class Calculadora {
                 break;
 
             default:
-                System.out.println("Opcion No valida");
+                System.out.println("\nOpcion No valida\n");
                 break;
         }
-
+    }catch (InputMismatchException e){
+        System.out.println("\nEntrada no valida: debes introducir un número\n");
+        sc.nextLine();
     }
+    }
+
         sc.close();
         System.out.println("Programa finalizado.");
     }
